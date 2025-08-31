@@ -41,7 +41,7 @@ CREATE TABLE IF NOT EXISTS `sk8_addiction_effects` (
     `drug_name` varchar(50) NOT NULL,
     `effect_type` enum('high','withdrawal') NOT NULL,
     `started_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    `expires_at` timestamp NOT NULL,
+    `expires_at` timestamp NULL DEFAULT NULL,
     `intensity` int(3) NOT NULL DEFAULT 100,
     `active` tinyint(1) NOT NULL DEFAULT 1,
     PRIMARY KEY (`id`),
