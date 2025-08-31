@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SK8 Addiction System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div class="addiction-menu" id="addictionMenu" style="display: none;">
+            <div class="menu-container">
+                <div class="menu-header">
+                    <div class="header-shimmer"></div>
+                    <h1>💊 Závislostní systém</h1>
+                    <button class="close-btn" id="closeBtn">✕</button>
+                </div>
+
+                <div class="menu-content">
+                    <div class="section">
+                        <h2>📊 Stav závislostí</h2>
+                        <div class="addictions-list" id="addictionsList">
+                            <div class="no-addictions" id="noAddictions">
+                                <span class="icon">✅</span>
+                                <p>Nejste závislý/á na žádné substanci</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <h2>🏥 Možnosti léčby</h2>
+                        <div class="treatments-list" id="treatmentsList">
+                            <div class="treatment-item" data-type="ems">
+                                <div class="treatment-info">
+                                    <div class="treatment-icon">🚑</div>
+                                    <div class="treatment-details">
+                                        <h3>EMS Léčba</h3>
+                                        <p>Profesionální lékařská péče</p>
+                                        <div class="treatment-stats">
+                                            <span class="stat">Účinnost: 95%</span>
+                                            <span class="stat">Snížení: 40%</span>
+                                            <span class="stat cost">Cena: $2,500</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary treatment-btn" data-type="ems">
+                                    Požádat o léčbu
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <h2>📋 Informace o drogách</h2>
+                        <div class="drugs-info" id="drugsInfo">
+                            <div class="info-text">
+                                <p>💡 <strong>Tip:</strong> Čím déle užíváte drogy, tím vyšší je riziko závislosti.</p>
+                                <p>⚠️ <strong>Pozor:</strong> Abstinenční příznaky se mohou objevit při dlouhodobé závislosti.</p>
+                                <p>🏥 <strong>Léčba:</strong> Vyhledejte odbornou pomoc v rehabilitačních centrech.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-footer">
+                    <div class="footer-info">
+                        <span class="brand">🧠 SK8 DEVELOPMENT</span>
+                        <span class="version">v1.0.0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="notifications-container" id="notificationsContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
